@@ -458,5 +458,70 @@
     "score": 1398.0,
     "text": "Open, edit, and sort photos instantly—no extra tools needed.  \nwindows-image-viewer bundles viewer, editor, and file shortcuts.",
     "date": "2026-11-28"
+  },
+  {
+    "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+    "stars": 1800,
+    "language": "C#",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 902.38,
+    "text": "Add Mica and Acrylic to any Win32 window.  \nwindows-mica-backdrop-customizer: per‑app backdrop GUI.",
+    "date": "2026-11-29"
+  },
+  {
+    "full_name": "quartzdev666/windows-pdf-editor",
+    "url": "https://github.com/quartzdev666/windows-pdf-editor",
+    "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+    "stars": 1773,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Productivity",
+    "score": 884.05,
+    "text": "Merge, split, rotate PDFs without leaving Windows.  \nwindows-pdf-editor gives a visual, free editor for page organization.",
+    "date": "2026-11-29"
+  },
+  {
+    "full_name": "Codelab781/windows-clipboard-sync-manager",
+    "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+    "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+    "stars": 1727,
+    "language": "C#",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 867.34,
+    "text": "Copy on one PC, paste on another—no USB, no email.  \nwindows-clipboard-sync-manager shares text, images, files instantly.",
+    "date": "2026-11-29"
+  },
+  {
+    "full_name": "Loris-593/notebook-fan-control-windows",
+    "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+    "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+    "stars": 1285,
+    "language": "C#",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 641.36,
+    "text": "Keep your Windows laptop cool without digging into BIOS.  \nNotebook Fan Control – free GUI for custom fan profiles.",
+    "date": "2026-11-29"
+  },
+  {
+    "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
+    "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+    "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+    "stars": 1239,
+    "language": "C++",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 620.29,
+    "text": "Add blur, acrylic or Mica to Windows 10/11 without buying a theme.  \nwindows-dwm-blur-glass-customizer does it for free.",
+    "date": "2026-11-29"
   }
 ]
