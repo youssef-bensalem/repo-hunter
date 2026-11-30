@@ -523,5 +523,70 @@
     "score": 620.29,
     "text": "Add blur, acrylic or Mica to Windows 10/11 without buying a theme.  \nwindows-dwm-blur-glass-customizer does it for free.",
     "date": "2026-11-29"
+  },
+  {
+    "full_name": "nocta1554/windows-video-downloader-gui",
+    "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+    "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+    "stars": 1529,
+    "language": "C++",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 488.8,
+    "text": "Download YouTube and 1,000+ videos without a terminal. windows-video-downloader-gui wraps yt‑dlp in a Windows GUI.",
+    "date": "2026-11-30"
+  },
+  {
+    "full_name": "leaf7684/windows-modern-media-player",
+    "url": "https://github.com/leaf7684/windows-modern-media-player",
+    "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+    "stars": 1429,
+    "language": "C#",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 456.32,
+    "text": "Full VLC playback in a native Windows UI, no CLI needed – windows-modern-media-player",
+    "date": "2026-11-30"
+  },
+  {
+    "full_name": "Ash793318/windows-hardware-monitor",
+    "url": "https://github.com/Ash793318/windows-hardware-monitor",
+    "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+    "stars": 1417,
+    "language": "C#",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 450.14,
+    "text": "All CPU, GPU, fan and SSD temps in one window.  \nwindows-hardware-monitor – free, open-source sensor viewer.",
+    "date": "2026-11-30"
+  },
+  {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "stars": 2793,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 381.68,
+    "text": "Production‑ready code from one prompt, fully verified.  \n100x‑engineer‑skill makes AI output ship‑ready with formal checks.",
+    "date": "2026-11-30"
+  },
+  {
+    "full_name": "sol1560/Captae",
+    "url": "https://github.com/sol1560/Captae",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "stars": 1505,
+    "language": "Rust",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "AI",
+    "score": 371.43,
+    "text": "All your video downloads stay on your machine. No cloud, no sharing.  \nCaptae – local media downloader, library, AI bridge.  \nby @solllin",
+    "date": "2026-11-30"
   }
 ]
