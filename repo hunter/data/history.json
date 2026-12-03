@@ -653,5 +653,70 @@
     "score": 218.32,
     "text": "Get instant pop‑up paper worlds without 3D modeling.  \npapercraft turns code into printable cardstock scenes.  \nby @xikhar",
     "date": "2026-12-02"
+  },
+  {
+    "full_name": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 1821,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "AI",
+    "score": 1821.0,
+    "text": "80× faster 3‑D eval and GLB export.  \nForma – 1.7 MB Rust engine replaces headless Blender.",
+    "date": "2026-12-03"
+  },
+  {
+    "full_name": "baidu/Unlimited-SVG",
+    "url": "https://github.com/baidu/Unlimited-SVG",
+    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "stars": 2206,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 271.43,
+    "text": "Instantly turn any image into a clean SVG. Unlimited‑SVG runs locally with a 0.5 B model.",
+    "date": "2026-12-03"
+  },
+  {
+    "full_name": "clipy-recorder/clipy",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "stars": 1888,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": "npm i -g @clipy/cli",
+    "category": "AI",
+    "score": 178.07,
+    "text": "Instant bug‑report videos that AI can read.  \nclipy – record screen, voice and get an AREC file for Claude, Codex, etc.  \nby @clipysupport",
+    "date": "2026-12-03"
+  },
+  {
+    "full_name": "ferloom/Wireless-Device-Battery-Monitor",
+    "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+    "description": "BatteryHub - Rewritten in Rust",
+    "stars": 1193,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 112.61,
+    "text": "Battery % for mouse, headset, keyboard, controller on the taskbar.  \nBatteryHub (Rust) under 1 MB RAM.",
+    "date": "2026-12-03"
+  },
+  {
+    "full_name": "tweak-for-me/impulse",
+    "url": "https://github.com/tweak-for-me/impulse",
+    "description": "Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.",
+    "stars": 814,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 64.41,
+    "text": "Control your trainer without Alt‑Tabbing.  \nImpulse – hotkeys, overlay & phone UI for Windows game trainers.",
+    "date": "2026-12-03"
   }
 ]
