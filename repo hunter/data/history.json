@@ -718,5 +718,70 @@
     "score": 64.41,
     "text": "Control your trainer without Alt‑Tabbing.  \nImpulse – hotkeys, overlay & phone UI for Windows game trainers.",
     "date": "2026-12-03"
+  },
+  {
+    "full_name": "luka0x12/Lyra",
+    "url": "https://github.com/luka0x12/Lyra",
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "stars": 1162,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 669.96,
+    "text": "A 326M GPT you can run on a single RTX 3060 Ti.  \nLyra-326M gives you a full pretrain‑to‑chat pipeline, open‑source.",
+    "date": "2026-12-04"
+  },
+  {
+    "full_name": "antfu/img-auto-parallax",
+    "url": "https://github.com/antfu/img-auto-parallax",
+    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+    "stars": 876,
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 205.08,
+    "text": "img-auto-parallax: An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right…",
+    "date": "2026-12-04"
+  },
+  {
+    "full_name": "DEEIX-AI/cpui",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "description": "Native desktop apps in Rust, rendered on the CPU.",
+    "stars": 838,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Dev tool",
+    "score": 135.2,
+    "text": "Native Rust desktop UI that runs entirely on the CPU.  \ncpui – lightweight framework, 27 MB idle, 0.1 ms frame.",
+    "date": "2026-12-04"
+  },
+  {
+    "full_name": "rokartur/vsrustium",
+    "url": "https://github.com/rokartur/vsrustium",
+    "description": "Visual Studio Code, rebuilt in Rust",
+    "stars": 1071,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Other",
+    "score": 116.64,
+    "text": "VS Code starts in 2.9 s, memory under 500 MiB.  \nvsrustium – the same editor, rebuilt in Rust.",
+    "date": "2026-12-04"
+  },
+  {
+    "full_name": "chanke17/KuroCat",
+    "url": "https://github.com/chanke17/KuroCat",
+    "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+    "stars": 1029,
+    "language": "C++",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 115.74,
+    "text": "A cat that mirrors every keystroke and mouse move, even in games.  \nKuroCat delivers this in an under‑1 MB native app.",
+    "date": "2026-12-04"
   }
 ]
