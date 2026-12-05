@@ -783,5 +783,70 @@
     "score": 115.74,
     "text": "A cat that mirrors every keystroke and mouse move, even in games.  \nKuroCat delivers this in an under‑1 MB native app.",
     "date": "2026-12-04"
+  },
+  {
+    "full_name": "seeARMS/keystone",
+    "url": "https://github.com/seeARMS/keystone",
+    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+    "stars": 954,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": "brew install keystone",
+    "category": "AI",
+    "score": 249.7,
+    "text": "Plain-English search for UniFi Protect footage.\nKeystone gives you AI Key features on your own hardware.",
+    "date": "2026-12-05"
+  },
+  {
+    "full_name": "openai/mcpfs",
+    "url": "https://github.com/openai/mcpfs",
+    "description": "MCP Filesystem Tools",
+    "stars": 815,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 221.03,
+    "text": "Mount MCP servers as a local filesystem.\nmcpfs turns remote tools into executable shell commands.",
+    "date": "2026-12-05"
+  },
+  {
+    "full_name": "wesmar/wsa-next",
+    "url": "https://github.com/wesmar/wsa-next",
+    "description": "WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases.",
+    "stars": 1250,
+    "language": "C++",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 127.96,
+    "text": "Android 15 on Windows 11 with Google Play.\nWSA-Next brings full AOSP and ARM64 support to your PC.\nby @wesmarpl",
+    "date": "2026-12-05"
+  },
+  {
+    "full_name": "hyscaler/HyScribe",
+    "url": "https://github.com/hyscaler/HyScribe",
+    "description": "HyScribe: Drop-in WordPress Rust replacement",
+    "stars": 649,
+    "language": "Rust",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Security",
+    "score": 121.06,
+    "text": "Run your WordPress site with a single Rust binary.\nHyScribe uses your existing database with no PHP.\nby @hyscaler",
+    "date": "2026-12-05"
+  },
+  {
+    "full_name": "sunbird-tools/sunbird",
+    "url": "https://github.com/sunbird-tools/sunbird",
+    "description": "sunbird aka phoenix-unlocker. Unlock phoenix on android/ios/windows discord along with plugins",
+    "stars": 830,
+    "language": "Rust",
+    "license": "EUPL-1.2",
+    "install": null,
+    "category": "Desktop app",
+    "score": 63.09,
+    "text": "Plugins and themes for Discord Phoenix.\nSunbird mods the new native Rust client on desktop and mobile.",
+    "date": "2026-12-05"
   }
 ]
