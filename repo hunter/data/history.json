@@ -848,5 +848,70 @@
     "score": 63.09,
     "text": "Plugins and themes for Discord Phoenix.\nSunbird mods the new native Rust client on desktop and mobile.",
     "date": "2026-12-05"
+  },
+  {
+    "full_name": "mxhm11cr/WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "stars": 4158,
+    "language": "C++",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Dev tool",
+    "score": 970.71,
+    "text": "Run macOS apps directly on your Windows desktop.\nWSM gives them individual windows and taskbar icons.",
+    "date": "2026-12-06"
+  },
+  {
+    "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+    "stars": 1466,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 727.13,
+    "text": "All top LLMs on one free endpoint.  \nmit-institute-free-ai-api: Claude, GPT, GLM via OpenAI API, no card needed.",
+    "date": "2026-12-06"
+  },
+  {
+    "full_name": "okimesem1983/blender-ai-mcp-addon",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "stars": 1437,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 716.79,
+    "text": "AI copilot that builds and tweaks Blender scenes via chat.  \nmcp-for-blender-pro adds visual chat + 21 scene tools.",
+    "date": "2026-12-06"
+  },
+  {
+    "full_name": "keklick1337/silent-hill-pc",
+    "url": "https://github.com/keklick1337/silent-hill-pc",
+    "description": "A from-scratch engine that plays Silent Hill",
+    "stars": 856,
+    "language": "C++",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Other",
+    "score": 67.23,
+    "text": "Ray‑traced Silent Hill on PC, no loading waits.  \nsilent‑hill‑pc runs the original from your disc image, rebuilt.  \nby @keklick1337",
+    "date": "2026-12-06"
+  },
+  {
+    "full_name": "weavon/weavon",
+    "url": "https://github.com/weavon/weavon",
+    "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+    "stars": 759,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": "brew install weavon/tap/weavon",
+    "category": "Productivity",
+    "score": 55.28,
+    "text": "Drop the heavy Pandoc, keep all filters.  \nweavon is a Rust drop‑in, 9.3 MB, no TeX, runs as pandoc.",
+    "date": "2026-12-06"
   }
 ]
