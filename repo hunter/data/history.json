@@ -913,5 +913,70 @@
     "score": 55.28,
     "text": "Drop the heavy Pandoc, keep all filters.  \nweavon is a Rust drop‑in, 9.3 MB, no TeX, runs as pandoc.",
     "date": "2026-12-06"
+  },
+  {
+    "full_name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 12498,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "AI",
+    "score": 2486.51,
+    "text": "3D modeling in a 1.7 MB Rust binary.  \nsculta (wrong-nebula/sculta) gives 80× faster eval, tiny memory, built‑in render.  \nby @wrongnebula",
+    "date": "2026-12-07"
+  },
+  {
+    "full_name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 2121,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1354.76,
+    "text": "Turn any topic into a playable game—learn by doing.  \nGame-Anything builds AI‑driven learning games in the browser.",
+    "date": "2026-12-07"
+  },
+  {
+    "full_name": "google-deepmind/formal-papers",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "stars": 1233,
+    "language": "Lean",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Other",
+    "score": 402.42,
+    "text": "Stop writing missing lemmas for every paper.  \nformal-papers gives Lean 4 formalizations and a shared PaperLib.",
+    "date": "2026-12-07"
+  },
+  {
+    "full_name": "xikhar/pixelcore",
+    "url": "https://github.com/xikhar/pixelcore",
+    "description": "An Agent Skill for making pixel art games and animations",
+    "stars": 1395,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 372.39,
+    "text": "No sprite sheets.  \npixelcore builds pixel art frames from light, shape, motion primitives on demand.  \nby @xikhar",
+    "date": "2026-12-07"
+  },
+  {
+    "full_name": "nullmoth/daisy",
+    "url": "https://github.com/nullmoth/daisy",
+    "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+    "stars": 1005,
+    "language": "C",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Desktop app",
+    "score": 111.36,
+    "text": "Windows games stuck on old 32‑bit? Convert them to native Mac apps in minutes.  \nDaisy rewrites the code, no VM needed.",
+    "date": "2026-12-07"
   }
 ]
