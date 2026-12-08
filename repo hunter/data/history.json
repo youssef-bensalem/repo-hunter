@@ -978,5 +978,57 @@
     "score": 111.36,
     "text": "Windows games stuck on old 32‑bit? Convert them to native Mac apps in minutes.  \nDaisy rewrites the code, no VM needed.",
     "date": "2026-12-07"
+  },
+  {
+    "full_name": "sai2fast/zword",
+    "url": "https://github.com/sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "stars": 1078,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 741.32,
+    "text": "Full binary decompilation in seconds, clean C‑like output.  \nzword serves AI agents byte‑backed answers with one command.",
+    "date": "2026-12-08"
+  },
+  {
+    "full_name": "atomsprout/vphone-windows",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "stars": 1251,
+    "language": "PowerShell",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Desktop app",
+    "score": 474.69,
+    "text": "iOS 27 runs in a native Windows window, no WSL.  \nvphone-windows boots a virtual iPhone via QEMU + Vulkan.",
+    "date": "2026-12-08"
+  },
+  {
+    "full_name": "ibelick/skills",
+    "url": "https://github.com/ibelick/skills",
+    "description": "Making things with agents.",
+    "stars": 2741,
+    "language": "Markdown",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 326.3,
+    "text": "skills: Making things with agents.\nby @ibelick",
+    "date": "2026-12-08"
+  },
+  {
+    "full_name": "boutell/tinydvd",
+    "url": "https://github.com/boutell/tinydvd",
+    "description": "Shrink DVDs by 75% without giving up DVD menus",
+    "stars": 80,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 4.16,
+    "text": "Fit a full DVD into ~2 GB and keep all menus, extras.  \ntinydvd shrinks DVDs ~75% and retains menus, commentaries, and quality.",
+    "date": "2026-12-08"
   }
 ]
