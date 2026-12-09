@@ -1030,5 +1030,70 @@
     "score": 4.16,
     "text": "Fit a full DVD into ~2 GB and keep all menus, extras.  \ntinydvd shrinks DVDs ~75% and retains menus, commentaries, and quality.",
     "date": "2026-12-08"
+  },
+  {
+    "full_name": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 1416,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 507.44,
+    "text": "Describe a scene and let an LLM build it.\nmeshmuse adds meshes, materials and lights in Blender.",
+    "date": "2026-12-09"
+  },
+  {
+    "full_name": "shengshu-ai/Vidu-S3",
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
+    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "stars": 1098,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Other",
+    "score": 474.46,
+    "text": "Stream interactive avatars and edit live video feeds.\nVidu S3 runs 1080p video inference in real time.",
+    "date": "2026-12-09"
+  },
+  {
+    "full_name": "QwinkleTee/fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "stars": 1525,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 446.42,
+    "text": "AI coding agents crawl on Windows.\nfastsh runs them at Linux speed in a single Rust exe.",
+    "date": "2026-12-09"
+  },
+  {
+    "full_name": "mrnote-ai/MRNote",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "stars": 1185,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Productivity",
+    "score": 210.7,
+    "text": "Notion, Miro and Office on one canvas.\nMRNote edits real docx, xlsx and pptx files.",
+    "date": "2026-12-09"
+  },
+  {
+    "full_name": "nvdriver/nvdriver-windows",
+    "url": "https://github.com/nvdriver/nvdriver-windows",
+    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "stars": 1052,
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Desktop app",
+    "score": 154.55,
+    "text": "A clean-room NVIDIA Windows driver in 100% Rust.\nRuns CUDA workloads and unlocks NVENC limits.",
+    "date": "2026-12-09"
   }
 ]
