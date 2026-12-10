@@ -1095,5 +1095,70 @@
     "score": 154.55,
     "text": "A clean-room NVIDIA Windows driver in 100% Rust.\nRuns CUDA workloads and unlocks NVENC limits.",
     "date": "2026-12-09"
+  },
+  {
+    "full_name": "tiann/iDroid",
+    "url": "https://github.com/tiann/iDroid",
+    "description": "Open an app. You're in iOS.",
+    "stars": 4610,
+    "language": "C++",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 3324.59,
+    "text": "Run unmodified iOS inside an ordinary Android app.\nNo root, no flashing, and no CPU emulation.\nby @weishu1024",
+    "date": "2026-12-10"
+  },
+  {
+    "full_name": "51bodila/quant-trading-math",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "stars": 2996,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 2982.56,
+    "text": "150 tested Python functions for quant trading math.\nBlack-Scholes, Kelly sizing, and Sharpe tests in pure numpy.",
+    "date": "2026-12-10"
+  },
+  {
+    "full_name": "larpcity/larp",
+    "url": "https://github.com/larpcity/larp",
+    "description": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp",
+    "stars": 15549,
+    "language": "HLSL",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Dev tool",
+    "score": 2848.53,
+    "text": "Run Xbox Series titles natively on Windows.\nlarp is a compatibility layer for console binaries.",
+    "date": "2026-12-10"
+  },
+  {
+    "full_name": "Misakago/langcore-live2d-studio",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "stars": 1573,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "AI",
+    "score": 1114.54,
+    "text": "Run Live2D rigs in the browser with zero SDK dependencies.\nWebGL2 engine with physics and local ARKit face tracking.\nby @misakagogogo",
+    "date": "2026-12-10"
+  },
+  {
+    "full_name": "facebookresearch/universal-brain",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "stars": 1081,
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "install": "pip install universal-brain",
+    "category": "Other",
+    "score": 703.73,
+    "text": "Embed EEG, MEG, and fMRI with the same weights.\nPretrained on 113k hours of brain recordings.",
+    "date": "2026-12-10"
   }
 ]
