@@ -1160,5 +1160,70 @@
     "score": 703.73,
     "text": "Embed EEG, MEG, and fMRI with the same weights.\nPretrained on 113k hours of brain recordings.",
     "date": "2026-12-10"
+  },
+  {
+    "full_name": "anomalyco/tear",
+    "url": "https://github.com/anomalyco/tear",
+    "description": "Deterministic simulation and model-based testing. Verify your code.",
+    "stars": 1484,
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Dev tool",
+    "score": 1204.97,
+    "text": "Find concurrency bugs before production.\ntear tests real apps deterministically with exact bug replay.\nby @anomalyco",
+    "date": "2026-12-11"
+  },
+  {
+    "full_name": "anshpay/simbox",
+    "url": "https://github.com/anshpay/simbox",
+    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "stars": 1927,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Dev tool",
+    "score": 555.9,
+    "text": "Build and test iOS apps on Linux without a Mac.\nsimbox runs Apple simulators with zero VMs.\nby @anshpay",
+    "date": "2026-12-11"
+  },
+  {
+    "full_name": "Covex-Code/covex-neuron",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "stars": 3372,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 529.23,
+    "text": "Serve a 1.1T MoE model on one Trainium2 instance.\ncovex-neuron brings vLLM and NKI kernels to AWS.",
+    "date": "2026-12-11"
+  },
+  {
+    "full_name": "Aditya1404Sal/wasmdroid",
+    "url": "https://github.com/Aditya1404Sal/wasmdroid",
+    "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+    "stars": 1341,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 235.35,
+    "text": "Android 17 running entirely in a browser tab.\nDrop in an APK and wasmdroid runs it with zero setup.\nby @AdiTechSavvy",
+    "date": "2026-12-11"
+  },
+  {
+    "full_name": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 1317,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 161.71,
+    "text": "Let Claude control Blender directly.\nrust-blender-mcp gives models 21 typed tools with full rollback.\nby @EL4CTEO",
+    "date": "2026-12-11"
   }
 ]
