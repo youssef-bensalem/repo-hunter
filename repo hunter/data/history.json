@@ -1225,5 +1225,70 @@
     "score": 161.71,
     "text": "Let Claude control Blender directly.\nrust-blender-mcp gives models 21 typed tools with full rollback.\nby @EL4CTEO",
     "date": "2026-12-11"
+  },
+  {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "stars": 1198,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Design & media",
+    "score": 694.17,
+    "text": "Stream full 48 kHz songs from text on your own machine.\nACE Music generates them faster than they play.",
+    "date": "2026-12-12"
+  },
+  {
+    "full_name": "warpdotdev/open-factory-spec",
+    "url": "https://github.com/warpdotdev/open-factory-spec",
+    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "stars": 1045,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 350.38,
+    "text": "Infrastructure as code, but for AI coding agents.\nDefine workers, triggers, and evals in pure YAML.",
+    "date": "2026-12-12"
+  },
+  {
+    "full_name": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "stars": 1055,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 237.41,
+    "text": "Wake up to projects built while you were asleep.\nsleepytoken spends leftover AI tokens on your backlog.\nby @erkamyaman_ng",
+    "date": "2026-12-12"
+  },
+  {
+    "full_name": "Azzurriii/egron",
+    "url": "https://github.com/Azzurriii/egron",
+    "description": "An open source application firewall and network monitor for macOS.",
+    "stars": 178,
+    "language": "Swift",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Security",
+    "score": 21.27,
+    "text": "See every server your Mac apps talk to.\nEgron stops outbound connections and asks you first.",
+    "date": "2026-12-12"
+  },
+  {
+    "full_name": "plainprince/pwb",
+    "url": "https://github.com/plainprince/pwb",
+    "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+    "stars": 108,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Security",
+    "score": 5.4,
+    "text": "A serverless web stack written in Rust.\npwb gives you onion routing, search, and a native browser.",
+    "date": "2026-12-12"
   }
 ]
