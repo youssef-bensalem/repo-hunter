@@ -1290,5 +1290,70 @@
     "score": 5.4,
     "text": "A serverless web stack written in Rust.\npwb gives you onion routing, search, and a native browser.",
     "date": "2026-12-12"
+  },
+  {
+    "full_name": "petergpt/cpp-3d-styles",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "stars": 1182,
+    "language": "C++",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 539.9,
+    "text": "630 animation styles built entirely in C++.\nFeed a recipe to your coding agent to generate 3D scenes.",
+    "date": "2026-12-13"
+  },
+  {
+    "full_name": "maobao-ai/banana3-25d-parallax",
+    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+    "stars": 1085,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 258.98,
+    "text": "One flat image becomes a 60fps 2.5D parallax video.\nAuto-splits RGBA layers and renders real 3D depth.",
+    "date": "2026-12-13"
+  },
+  {
+    "full_name": "LewisOrton/tailremote",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+    "stars": 1363,
+    "language": "C",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Self-hosted",
+    "score": 119.6,
+    "text": "0.5 MB remote desktop host written in pure C.\nStreams up to 120fps to any browser over Tailscale.",
+    "date": "2026-12-13"
+  },
+  {
+    "full_name": "NebuSec/ArtexPot",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "description": "Honeypots that hack the hacking agent back",
+    "stars": 1441,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 111.74,
+    "text": "Seven honeypots that hack autonomous AI agents back.\nNo prompt injection, just code execution inside their container.\nby @nebusecurity",
+    "date": "2026-12-13"
+  },
+  {
+    "full_name": "cr545l/offidia",
+    "url": "https://github.com/cr545l/offidia",
+    "description": "A complete note-taking app in a single HTML file.",
+    "stars": 68,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Productivity",
+    "score": 63.45,
+    "text": "A full note-taking app in a single HTML file.\noffidia saves edits directly back into the file.",
+    "date": "2026-12-13"
   }
 ]
