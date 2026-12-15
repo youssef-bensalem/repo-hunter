@@ -1355,5 +1355,70 @@
     "score": 63.45,
     "text": "A full note-taking app in a single HTML file.\noffidia saves edits directly back into the file.",
     "date": "2026-12-13"
+  },
+  {
+    "full_name": "51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 6646,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1525.75,
+    "text": "One command finds the best uncensored model for your GPU.\nuai installs it and tunes your Ollama context.",
+    "date": "2026-12-15"
+  },
+  {
+    "full_name": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "stars": 1862,
+    "language": null,
+    "license": "MIT",
+    "install": "brew install anomalyco/tap/blood-tools",
+    "category": "Dev tool",
+    "score": 624.87,
+    "text": "Drop-in replacements for jq, fd, and ripgrep with zero unsafe code.\nBlood ships five fast CLI tools.\nby @anomalyco",
+    "date": "2026-12-15"
+  },
+  {
+    "full_name": "mikutyan4/P-Accept",
+    "url": "https://github.com/mikutyan4/P-Accept",
+    "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+    "stars": 1083,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 161.82,
+    "text": "Get your paper acceptance odds before you submit.\nP-Accept ranks your draft against real accepted papers.",
+    "date": "2026-12-15"
+  },
+  {
+    "full_name": "Rover1218/PixelPerch",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "stars": 997,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "Productivity",
+    "score": 130.5,
+    "text": "A Dynamic Island and glass dock for Windows 11.\nPixelPerch fits it all into a 2 MB Rust binary.\nby @Rover",
+    "date": "2026-12-15"
+  },
+  {
+    "full_name": "VRonGitHub/RustCord",
+    "url": "https://github.com/VRonGitHub/RustCord",
+    "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+    "stars": 943,
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "install": "brew install cmake",
+    "category": "Desktop app",
+    "score": 99.75,
+    "text": "Discord as a native desktop app written in Rust.\nNo Electron and no embedded browser engine.\nby @vr_officialx",
+    "date": "2026-12-15"
   }
 ]
