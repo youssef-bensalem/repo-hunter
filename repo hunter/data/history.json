@@ -1420,5 +1420,70 @@
     "score": 99.75,
     "text": "Discord as a native desktop app written in Rust.\nNo Electron and no embedded browser engine.\nby @vr_officialx",
     "date": "2026-12-15"
+  },
+  {
+    "full_name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 7366,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 8849.7,
+    "text": "Talk to your Mac and it clicks for you.\nFreefall streams screen and voice to any LLM.\nby @WalidBou07",
+    "date": "2026-12-16"
+  },
+  {
+    "full_name": "saadkamal/opensky",
+    "url": "https://github.com/saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 929,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1048.53,
+    "text": "Control your desktop with voice or text.\nOpensky clicks, types, and can run offline via Ollama.",
+    "date": "2026-12-16"
+  },
+  {
+    "full_name": "huami1314/Facet",
+    "url": "https://github.com/huami1314/Facet",
+    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+    "stars": 1003,
+    "language": "Swift",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 278.64,
+    "text": "Customize iOS Wallet cards, app icons, and the status bar.\nFacet applies system tweaks directly on your device.",
+    "date": "2026-12-16"
+  },
+  {
+    "full_name": "JustDashboard/Just-Dashboard",
+    "url": "https://github.com/JustDashboard/Just-Dashboard",
+    "description": "Your whole Linux server in one private control panel: deploy apps, Docker, databases, proxy & TLS, terminal, files, Git and backups. Free and self-hosted.",
+    "stars": 156,
+    "language": "Go",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Self-hosted",
+    "score": 7.8,
+    "text": "Manage Docker, databases, TLS, and files in one UI.\nJust Dashboard puts your whole Linux server in a tab.",
+    "date": "2026-12-16"
+  },
+  {
+    "full_name": "cleett/amda",
+    "url": "https://github.com/cleett/amda",
+    "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
+    "stars": 64,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Other",
+    "score": 3.71,
+    "text": "Run unmodified CUDA binaries on AMD GPUs.\namda replaces ROCm with a 10 MB pure Rust runtime.",
+    "date": "2026-12-16"
   }
 ]
