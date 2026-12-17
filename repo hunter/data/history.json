@@ -1524,5 +1524,57 @@
     "score": 98.35,
     "text": "Turn any file—PDF, code, audio, video—into a verified ontology with provenance in one command.",
     "date": "2026-12-16"
+  },
+  {
+    "full_name": "azakhary/humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "stars": 1260,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 679.94,
+    "text": "Face sculpting, hair grooming, and cloth simulation in one tool.\nhumanoit exports fully rigged GLBs.",
+    "date": "2026-12-17"
+  },
+  {
+    "full_name": "future-agi/omega",
+    "url": "https://github.com/future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "stars": 1689,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "install": "brew install future-agi/tap/omega",
+    "category": "AI",
+    "score": 234.02,
+    "text": "Build agent teams that run for days, wake on events, and survive crashes.\nby @futureagi_",
+    "date": "2026-12-17"
+  },
+  {
+    "full_name": "cayden970207/nb3-pixel-character-craft",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "stars": 1019,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Design & media",
+    "score": 231.55,
+    "text": "nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio…\nby @Cayden970207",
+    "date": "2026-12-17"
+  },
+  {
+    "full_name": "ShintoKosei/Opusetta",
+    "url": "https://github.com/ShintoKosei/Opusetta",
+    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+    "stars": 1049,
+    "language": "Kotlin",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "AI",
+    "score": 188.25,
+    "text": "Get a clean Android fingerprint for region‑locked AI apps.  \nOpusetta lets LSPosed spoof SIM, timezone, GPS, Wi‑Fi and more.",
+    "date": "2026-12-17"
   }
 ]
