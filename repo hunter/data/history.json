@@ -1576,5 +1576,44 @@
     "score": 188.25,
     "text": "Get a clean Android fingerprint for region‑locked AI apps.  \nOpusetta lets LSPosed spoof SIM, timezone, GPS, Wi‑Fi and more.",
     "date": "2026-12-17"
+  },
+  {
+    "full_name": "nexu-io/opentv",
+    "url": "https://github.com/nexu-io/opentv",
+    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "stars": 1316,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 448.11,
+    "text": "Cut AI video spend to 10% and push viral short dramas.  \nopentv – open‑source LibTV alternative with 210+ remixable templates.  \n\nDitch costly SaaS video studios like LibTV.  \nopentv lets you produce locally, free, with 210+ one‑click workflows.",
+    "date": "2026-12-18"
+  },
+  {
+    "full_name": "O2eg/prompt-and-agent-engineering",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+    "stars": 985,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 129.64,
+    "text": "Ready-to-use guide that walks you from prompt writing to agent‑driven code review.",
+    "date": "2026-12-18"
+  },
+  {
+    "full_name": "FedNazar/KittenRed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "description": "A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)",
+    "stars": 32,
+    "language": "C",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Dev tool",
+    "score": 13.16,
+    "text": "Near‑zlib compression, 10× faster decompress.  \nKittenRed: SIMD‑friendly, AVX2‑optimized LZSS library.",
+    "date": "2026-12-18"
   }
 ]
