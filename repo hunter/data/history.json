@@ -1615,5 +1615,57 @@
     "score": 13.16,
     "text": "Near‑zlib compression, 10× faster decompress.  \nKittenRed: SIMD‑friendly, AVX2‑optimized LZSS library.",
     "date": "2026-12-18"
+  },
+  {
+    "full_name": "jonathanmuller/NoModem",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "stars": 3664,
+    "language": "C",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Other",
+    "score": 1730.95,
+    "text": "Real 4G LTE data on a $5 ESP32-S3.\nNoModem turns the Wi-Fi radio into a software modem.",
+    "date": "2026-12-19"
+  },
+  {
+    "full_name": "51bodila/101-percent-of-astra-6.3",
+    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "stars": 1168,
+    "language": "PowerShell",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 668.29,
+    "text": "The Astra setup OpenAI engineers recommend in one install.\nAdds 16 skills, AGENTS.md rules, and a Codex profile.\nby @0xCodila",
+    "date": "2026-12-19"
+  },
+  {
+    "full_name": "yushu-ing/MacOverseas",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+    "stars": 1032,
+    "language": "Swift",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 325.91,
+    "text": "Turn on region-locked Apple features on your Mac.\nMacOverseas unlocks Apple Intelligence, News, and Maps.",
+    "date": "2026-12-19"
+  },
+  {
+    "full_name": "V3sr/chonk.cpp",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+    "stars": 157,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 222.62,
+    "text": "Run a 50GB MoE model on a 24GB GPU at 100+ tok/s.\nchonk.cpp caches experts in VRAM for llama.cpp.",
+    "date": "2026-12-19"
   }
 ]
