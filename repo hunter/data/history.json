@@ -1667,5 +1667,44 @@
     "score": 222.62,
     "text": "Run a 50GB MoE model on a 24GB GPU at 100+ tok/s.\nchonk.cpp caches experts in VRAM for llama.cpp.",
     "date": "2026-12-19"
+  },
+  {
+    "full_name": "the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc",
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "stars": 6869,
+    "language": null,
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 6869.0,
+    "text": "MIT freedom, but Claude can’t train on it.  \nMITNC-1.0 blocks Anthropic while keeping permissive terms.",
+    "date": "2026-12-20"
+  },
+  {
+    "full_name": "Bndrwe/bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "stars": 1929,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1191.45,
+    "text": "3D photoreal renders in ms, 1 MB binary.  \nbob – modeling, lighting, path‑tracing for AI agents, zero deps.",
+    "date": "2026-12-20"
+  },
+  {
+    "full_name": "DeepCybo-PhysAI/360-JEPA",
+    "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+    "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+    "stars": 1098,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 120.31,
+    "text": "360-JEPA: 360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench.",
+    "date": "2026-12-20"
   }
 ]
