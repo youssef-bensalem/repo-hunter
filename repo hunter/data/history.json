@@ -1706,5 +1706,70 @@
     "score": 120.31,
     "text": "360-JEPA: 360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench.",
     "date": "2026-12-20"
+  },
+  {
+    "full_name": "Sudhendra/pretrain-index",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "stars": 1508,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 875.25,
+    "text": "All pre‑training tricks, specs and graphs in one markdown repo.  \npretrain-index: 354 techniques, live sources, Scalar API.  \nby @wthagi",
+    "date": "2026-12-21"
+  },
+  {
+    "full_name": "khanhduytran0/3uFPSync",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "stars": 1891,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 865.02,
+    "text": "One script gives you permasigned delisted iOS apps.  \n3uFPSync pulls 3uTools FairPlay creds for re‑personalized IPAs.  \nby @khanhduytran0",
+    "date": "2026-12-21"
+  },
+  {
+    "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "stars": 2315,
+    "language": "C++",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Design & media",
+    "score": 461.53,
+    "text": "Run macOS natively on an 8.8‑inch OLED tablet.  \nOPPO Pad Mini 27.3 – ARM64e macOS, iPadOS touch, dual‑boot.",
+    "date": "2026-12-21"
+  },
+  {
+    "full_name": "web-casa/divemakeup",
+    "url": "https://github.com/web-casa/divemakeup",
+    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "stars": 1264,
+    "language": "Go",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 371.62,
+    "text": "divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice,…",
+    "date": "2026-12-21"
+  },
+  {
+    "full_name": "hitxueliang/cancel-without-pain",
+    "url": "https://github.com/hitxueliang/cancel-without-pain",
+    "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+    "stars": 208,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 312.0,
+    "text": "cancel-without-pain: Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across…",
+    "date": "2026-12-21"
   }
 ]
