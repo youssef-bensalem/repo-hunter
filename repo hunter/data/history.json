@@ -1771,5 +1771,57 @@
     "score": 312.0,
     "text": "cancel-without-pain: Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across…",
     "date": "2026-12-21"
+  },
+  {
+    "full_name": "RitOnchain/opentick",
+    "url": "https://github.com/RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "stars": 1318,
+    "language": "HTML",
+    "license": "MIT",
+    "install": null,
+    "category": "Self-hosted",
+    "score": 610.97,
+    "text": "A self-hosted TradingView in one native binary.\nopentick needs zero dependencies and uses 8 MB of RAM.\nby @RitOnchain",
+    "date": "2026-12-22"
+  },
+  {
+    "full_name": "TiElixir/blender-anything",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "stars": 1927,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 319.5,
+    "text": "blender-anything turns a phone video into a metrically scaled Blender scene with camera path and lighting.",
+    "date": "2026-12-22"
+  },
+  {
+    "full_name": "aliumutidiz/frame-rust",
+    "url": "https://github.com/aliumutidiz/frame-rust",
+    "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+    "stars": 1329,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Design & media",
+    "score": 149.33,
+    "text": "frame-rust: Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism…",
+    "date": "2026-12-22"
+  },
+  {
+    "full_name": "day50-dev/unrefuse",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
+    "stars": 42,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 63.0,
+    "text": "Model refuses? It auto‑switches and retries.  \nunrefuse runs the turn on another model for you.",
+    "date": "2026-12-22"
   }
 ]
