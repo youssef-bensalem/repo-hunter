@@ -1823,5 +1823,70 @@
     "score": 63.0,
     "text": "Model refuses? It auto‑switches and retries.  \nunrefuse runs the turn on another model for you.",
     "date": "2026-12-22"
+  },
+  {
+    "full_name": "whstudio123/ChipCell",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "stars": 1021,
+    "language": "C",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 477.47,
+    "text": "A full LTE base station on a single ESP32 chip.  \nChipCell serves a web page to a phone over 4G without extra SDR.",
+    "date": "2026-12-23"
+  },
+  {
+    "full_name": "xzx34/PaperDraw",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "stars": 1119,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 168.38,
+    "text": "Ready-to-publish figures in minutes.  \nPaperDraw draws LaTeX figures & tables with AI.  \nby @xzx_34",
+    "date": "2026-12-23"
+  },
+  {
+    "full_name": "rustyardorg/rustyard",
+    "url": "https://github.com/rustyardorg/rustyard",
+    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "stars": 1289,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 143.19,
+    "text": "No more Electron bloat or hidden telemetry.  \nrustyard – find, verify and install Rust alternatives.\n\nNative Rust replacements for the tools you already use.  \nrustyard – open app store that swaps them for native Rust apps, offline install.",
+    "date": "2026-12-23"
+  },
+  {
+    "full_name": "11charts/11charts-app",
+    "url": "https://github.com/11charts/11charts-app",
+    "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+    "stars": 1157,
+    "language": null,
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Dev tool",
+    "score": 106.58,
+    "text": "11charts-app: Free order flow terminal for crypto.\nby @11chart",
+    "date": "2026-12-23"
+  },
+  {
+    "full_name": "germondai/trawl",
+    "url": "https://github.com/germondai/trawl",
+    "description": "Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.",
+    "stars": 1384,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Dev tool",
+    "score": 69.2,
+    "text": "Stop hitting Cloudflare CAPTCHAs – TRAWL clears them automatically.  \nFast repeats, local cache, and a FlareSolverr‑compatible API.  \nby @germondai",
+    "date": "2026-12-23"
   }
 ]
