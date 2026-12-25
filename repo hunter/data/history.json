@@ -1953,5 +1953,70 @@
     "score": 23.4,
     "text": "lone is a freestanding Lisp that runs on the kernel, no libc, just raw syscalls.",
     "date": "2026-12-24"
+  },
+  {
+    "full_name": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "stars": 3688,
+    "language": "Go",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 3518.1,
+    "text": "All Claude, Codex and Pi agents in one native app  \nalma – cross‑platform GUI for herdr agents  \nby @yetone",
+    "date": "2026-12-25"
+  },
+  {
+    "full_name": "adaptyteam/paywall-expert",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "stars": 1173,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 781.39,
+    "text": "paywall-expert tells you ship, hold, or roll back a price test based on net revenue per user.  \nby @adapty",
+    "date": "2026-12-25"
+  },
+  {
+    "full_name": "soci-art/3uFPSync-iOS",
+    "url": "https://github.com/soci-art/3uFPSync-iOS",
+    "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+    "stars": 996,
+    "language": "Swift",
+    "license": "MIT",
+    "install": null,
+    "category": "Desktop app",
+    "score": 173.7,
+    "text": "Forget 3uTools, VPN setup, and manual signing.  \n3uFPSync‑iOS installs encrypted IPA directly on iPhone.",
+    "date": "2026-12-25"
+  },
+  {
+    "full_name": "vanwayplus/open_solved_jepa",
+    "url": "https://github.com/vanwayplus/open_solved_jepa",
+    "description": "Open 'Solved JEPA'",
+    "stars": 968,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 87.77,
+    "text": "No more hand‑written templates for multimodal alignment  \nopen_solved_jepa: zero‑template CKA+Δz JEPA with 15M params",
+    "date": "2026-12-25"
+  },
+  {
+    "full_name": "lovisdotio/cloud-lab",
+    "url": "https://github.com/lovisdotio/cloud-lab",
+    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "stars": 1004,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 78.36,
+    "text": "Need realistic clouds in a browser without a heavy engine?  \ncloud‑lab is a WebGL 2 renderer you copy into any site.",
+    "date": "2026-12-25"
   }
 ]
