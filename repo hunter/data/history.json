@@ -2018,5 +2018,70 @@
     "score": 78.36,
     "text": "Need realistic clouds in a browser without a heavy engine?  \ncloud‑lab is a WebGL 2 renderer you copy into any site.",
     "date": "2026-12-25"
+  },
+  {
+    "full_name": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "stars": 4697,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 2954.01,
+    "text": "One bar does taskbar, Start, Alt‑Tab and quick settings.  \nsmooth – Rust‑native Windows 11 shell.\n\nCluttered taskbar got you down.  \nsmooth replaces it with a sleek Rust bar.",
+    "date": "2026-12-26"
+  },
+  {
+    "full_name": "anomalyco/bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "stars": 1577,
+    "language": "C",
+    "license": "MIT",
+    "install": "brew install anomalyco/tap/bloodshot",
+    "category": "Other",
+    "score": 1577.0,
+    "text": "Render a full‑feature film from a single code file.  \nbloodshot compiles everything to a ~5 MB native binary.  \nby @anomalyco",
+    "date": "2026-12-26"
+  },
+  {
+    "full_name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "stars": 1183,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1183.0,
+    "text": "blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer,…\nby @getcontextdev",
+    "date": "2026-12-26"
+  },
+  {
+    "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "stars": 999,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Other",
+    "score": 690.09,
+    "text": "hybrid-cls-v2: Efficient KV-Cache & Fast-Weight Prefill for coding and language.",
+    "date": "2026-12-26"
+  },
+  {
+    "full_name": "PycKamil/skyfall",
+    "url": "https://github.com/PycKamil/skyfall",
+    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "stars": 3005,
+    "language": "Swift",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 456.76,
+    "text": "Your Mac, your AI, no cloud.  \nSkyfall runs Gemma 4 on‑device, suggests actions from your screen.  \nby @KamilPyc",
+    "date": "2026-12-26"
   }
 ]
