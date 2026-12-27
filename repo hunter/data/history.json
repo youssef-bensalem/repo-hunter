@@ -2083,5 +2083,70 @@
     "score": 456.76,
     "text": "Your Mac, your AI, no cloud.  \nSkyfall runs Gemma 4 on‑device, suggests actions from your screen.  \nby @KamilPyc",
     "date": "2026-12-26"
+  },
+  {
+    "full_name": "rysana-os/ftlc",
+    "url": "https://github.com/rysana-os/ftlc",
+    "description": "FTLC is a C and C++ compiler",
+    "stars": 1328,
+    "language": "C++",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Dev tool",
+    "score": 710.82,
+    "text": "Native C23/C++23 binaries, zero‑deps, multi‑core compile.  \nFTLC – fast defaults, auto‑fix diagnostics, plugin hooks.",
+    "date": "2026-12-27"
+  },
+  {
+    "full_name": "pingdotgg/t3os",
+    "url": "https://github.com/pingdotgg/t3os",
+    "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "stars": 1519,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 246.98,
+    "text": "Run agents on a dead‑hand PC, no passwords, no SSH hassle.  \nt3os installs a headless Ubuntu with sudo auto‑approved.  \nby @pingdotgg",
+    "date": "2026-12-27"
+  },
+  {
+    "full_name": "qybaihe/skyphone",
+    "url": "https://github.com/qybaihe/skyphone",
+    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "stars": 1260,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 184.15,
+    "text": "Control your Android with voice, no USB needed.  \nskyphone streams screen to ChatGPT Skydive for real‑time commands.  \nby @xteam3301",
+    "date": "2026-12-27"
+  },
+  {
+    "full_name": "MaxGramser/homeassistant_espscreen",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "description": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
+    "stars": 2034,
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Other",
+    "score": 101.7,
+    "text": "Wall‑mounted touch UI for Home Assistant, built on cheap ESP32 panels.  \ntessera gives drag‑drop screens, no YAML or MQTT.",
+    "date": "2026-12-27"
+  },
+  {
+    "full_name": "zhengnanli/round-gauge",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "description": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
+    "stars": 64,
+    "language": "C",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 96.0,
+    "text": "Sixteen faces, live OBD data and an offline OSM map on a 1.75″ round ESP32‑S3 screen.",
+    "date": "2026-12-27"
   }
 ]
