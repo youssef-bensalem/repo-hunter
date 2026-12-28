@@ -2148,5 +2148,70 @@
     "score": 96.0,
     "text": "Sixteen faces, live OBD data and an offline OSM map on a 1.75″ round ESP32‑S3 screen.",
     "date": "2026-12-27"
+  },
+  {
+    "full_name": "everettjf/PocketNT",
+    "url": "https://github.com/everettjf/PocketNT",
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "stars": 1614,
+    "language": "C++",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 616.57,
+    "text": "Run Windows apps on Android without a VM.  \nPocketNT loads unmodified programs natively (ARM64, x64, x86).",
+    "date": "2026-12-28"
+  },
+  {
+    "full_name": "canaone-ca/canada-one",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "stars": 1958,
+    "language": "JavaScript",
+    "license": "CC-BY-4.0",
+    "install": null,
+    "category": "Other",
+    "score": 462.06,
+    "text": "All the basics—housing, jobs, transit—in one offline PWA.  \ncanaone-ca/canada-one bundles nine mini‑apps, English + Russian.",
+    "date": "2026-12-28"
+  },
+  {
+    "full_name": "cihataykas/talktofit-3d-exercises",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+    "stars": 1443,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 279.92,
+    "text": "Skip massive video libraries for workouts.  \ntalktofit-3d-exercises serves 680+ live 3D reps for web, iOS, Android.  \nby @cihataykas",
+    "date": "2026-12-28"
+  },
+  {
+    "full_name": "thom-heinrich/piratecontextprotocol",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+    "stars": 1254,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 153.97,
+    "text": "One link lets any LLM read or write your app—no SDK.  \npiratecontextprotocol: revocable URL‑based AI control.",
+    "date": "2026-12-28"
+  },
+  {
+    "full_name": "xirtus/Mapsynth",
+    "url": "https://github.com/xirtus/Mapsynth",
+    "description": "mathematically better textures",
+    "stars": 1266,
+    "language": "Rust",
+    "license": "MPL-2.0",
+    "install": null,
+    "category": "Other",
+    "score": 129.06,
+    "text": "Photoreal PBR textures for a few KB, not MB.  \nMapsynth synthesizes albedo, normal, roughness & height maps on the fly.  \nby @andreasxirtus",
+    "date": "2026-12-28"
   }
 ]
