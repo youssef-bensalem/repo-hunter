@@ -2213,5 +2213,70 @@
     "score": 129.06,
     "text": "Photoreal PBR textures for a few KB, not MB.  \nMapsynth synthesizes albedo, normal, roughness & height maps on the fly.  \nby @andreasxirtus",
     "date": "2026-12-28"
+  },
+  {
+    "full_name": "andrew-babo/gflow4ai",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "stars": 1695,
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 1695.0,
+    "text": "gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST…",
+    "date": "2026-12-29"
+  },
+  {
+    "full_name": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "stars": 1558,
+    "language": "C",
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "Desktop app",
+    "score": 1087.62,
+    "text": "Run Android 11 apps in 6 MB of RAM  \ntinydroid – a single‑process Android compatibility layer, no VM  \n\nStop allocating gigabytes for a dev emulator  \ntinydroid runs Android apps in 6 MB, no VM needed",
+    "date": "2026-12-29"
+  },
+  {
+    "full_name": "21ar/open-ui",
+    "url": "https://github.com/21ar/open-ui",
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "stars": 6295,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 753.63,
+    "text": "Stop guessing how a swipe should feel.  \nopen‑ui gives 2,400+ real UI interactions and design guides.",
+    "date": "2026-12-29"
+  },
+  {
+    "full_name": "superdesk-one/superdesk",
+    "url": "https://github.com/superdesk-one/superdesk",
+    "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+    "stars": 2050,
+    "language": null,
+    "license": "NOASSERTION",
+    "install": null,
+    "category": "AI",
+    "score": 223.4,
+    "text": "Tokenized stocks next to real share prices, all in one table.  \nSuperdesk does the compare, no install, no tabs.  \nby @superdesk_one",
+    "date": "2026-12-29"
+  },
+  {
+    "full_name": "imetn/homelab-os",
+    "url": "https://github.com/imetn/homelab-os",
+    "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+    "stars": 1187,
+    "language": "Go",
+    "license": "MIT",
+    "install": null,
+    "category": "Self-hosted",
+    "score": 188.77,
+    "text": "homelab-os: OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways.\nby @qingnianxiaozhe",
+    "date": "2026-12-29"
   }
 ]

@@ -1,5 +1,6 @@
 {
   "11charts/11charts-app": "2026-12-23",
+  "21ar/open-ui": "2026-12-29",
   "51bodila/101-percent-of-astra-6.3": "2026-12-19",
   "51bodila/all-uncensored-ai": "2026-12-15",
   "51bodila/quant-trading-math": "2026-12-10",
@@ -9,6 +10,7 @@
   "afk-surf/xnulinux": "2026-11-23",
   "alesha-pro/llm.asm": "2026-11-26",
   "aliumutidiz/frame-rust": "2026-12-22",
+  "andrew-babo/gflow4ai": "2026-12-29",
   "anomalyco/blood": "2026-12-15",
   "anomalyco/bloodshot": "2026-12-26",
   "anomalyco/tear": "2026-12-11",
@@ -67,6 +69,7 @@
   "hyscaler/hyscribe": "2026-12-05",
   "iamajmeena/neonclipping": "2026-11-23",
   "ibelick/skills": "2026-12-08",
+  "imetn/homelab-os": "2026-12-29",
   "immortal-protocols/lastbook": "2026-11-23",
   "indigo-0167/universal-game-mod-manager": "2026-11-25",
   "ink-q/agy-fast": "2026-12-02",
@@ -144,6 +147,7 @@
   "solv4626/steam-achievement-manager-windows": "2026-11-25",
   "sudhendra/pretrain-index": "2026-12-21",
   "sunbird-tools/sunbird": "2026-12-05",
+  "superdesk-one/superdesk": "2026-12-29",
   "sybil-solutions/inference-optimisation-skill": "2026-11-23",
   "symbolia-assurance/hybrid-cls-v2": "2026-12-26",
   "taichu-ai/zdtaichu5.1-4b": "2026-12-24",
@@ -173,5 +177,6 @@
   "yetone/alma": "2026-12-25",
   "yushu-ing/macoverseas": "2026-12-19",
   "zero5122/offline-file-converter-windows": "2026-11-25",
-  "zhengnanli/round-gauge": "2026-12-27"
+  "zhengnanli/round-gauge": "2026-12-27",
+  "zhinea/tinydroid": "2026-12-29"
 }
