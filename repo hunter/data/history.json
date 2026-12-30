@@ -2278,5 +2278,70 @@
     "score": 188.77,
     "text": "homelab-os: OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways.\nby @qingnianxiaozhe",
     "date": "2026-12-29"
+  },
+  {
+    "full_name": "NarYuki/Droidmony",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "stars": 2308,
+    "language": "Kotlin",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 1030.21,
+    "text": "Run HarmonyOS 7 on any arm64 Android phone—no root, no virtual machine.  \nDroidmony packages HarmonyOS as a normal app.  \nby @OpenHarmony810",
+    "date": "2026-12-30"
+  },
+  {
+    "full_name": "EddizEge/nobody",
+    "url": "https://github.com/EddizEge/nobody",
+    "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "stars": 1081,
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 399.15,
+    "text": "A real‑time human you can pull, splash, and age—no assets needed.  \nnobody runs in a single HTML file with WebGPU.",
+    "date": "2026-12-30"
+  },
+  {
+    "full_name": "kklemon/gpucc",
+    "url": "https://github.com/kklemon/gpucc",
+    "description": "An experimental fully GPU-based C compiler",
+    "stars": 875,
+    "language": "Cuda",
+    "license": "MIT",
+    "install": null,
+    "category": "Dev tool",
+    "score": 282.26,
+    "text": "Compile a 1.5 M‑line Linux kernel in ~0.5 s  \ngpucc – a CUDA‑powered C compiler that does parsing to ELF on the GPU",
+    "date": "2026-12-30"
+  },
+  {
+    "full_name": "andrewtdiz/anime-pilot",
+    "url": "https://github.com/andrewtdiz/anime-pilot",
+    "description": "An anime character built from code in Clay Engine",
+    "stars": 1209,
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": null,
+    "category": "Other",
+    "score": 273.75,
+    "text": "A full 3D anime character generated from pure TypeScript, no Blender needed.  \nanime-pilot builds a 253k‑triangle model in under a minute.",
+    "date": "2026-12-30"
+  },
+  {
+    "full_name": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "stars": 309,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "AI",
+    "score": 272.26,
+    "text": "Trapman: Endless honeypot maze for AI attack agents.",
+    "date": "2026-12-30"
   }
 ]
