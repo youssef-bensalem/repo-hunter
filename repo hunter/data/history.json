@@ -2343,5 +2343,70 @@
     "score": 272.26,
     "text": "Trapman: Endless honeypot maze for AI attack agents.",
     "date": "2026-12-30"
+  },
+  {
+    "full_name": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "stars": 3395,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 3395.0,
+    "text": "Dynamic 3D lighting and weather on flat 2D pixel art.\nwet-pixels runs through Python, Godot, or coding agents.",
+    "date": "2026-12-31"
+  },
+  {
+    "full_name": "WindySha/WinDroid",
+    "url": "https://github.com/WindySha/WinDroid",
+    "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+    "stars": 1212,
+    "language": "C++",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Desktop app",
+    "score": 376.38,
+    "text": "Run unmodified Windows 10 Mobile on Android.\nNo root, no virtual machine, just an ordinary app.",
+    "date": "2026-12-31"
+  },
+  {
+    "full_name": "AliSharjeell/BUADive",
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+    "stars": 1390,
+    "language": "Rust",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 233.91,
+    "text": "A computer use agent that moves before you finish your sentence.\nBUA Dive runs in Rust and lets you steer mid-task.\nby @alisharjeel",
+    "date": "2026-12-31"
+  },
+  {
+    "full_name": "facebookresearch/stem-fission",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+    "stars": 960,
+    "language": "Python",
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 185.81,
+    "text": "Split any track into vocals, bass, and drums.\nstem-fission runs locally and needs just 4 GB vRAM.",
+    "date": "2026-12-31"
+  },
+  {
+    "full_name": "devzeroo/PacketTriage",
+    "url": "https://github.com/devzeroo/PacketTriage",
+    "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+    "stars": 1101,
+    "language": "JavaScript",
+    "license": "AGPL-3.0",
+    "install": null,
+    "category": "Other",
+    "score": 139.93,
+    "text": "Drop a PCAP in your browser and see what broke in plain words.\nPacketTriage checks 300+ network issues locally.",
+    "date": "2026-12-31"
   }
 ]
