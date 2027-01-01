@@ -2408,5 +2408,70 @@
     "score": 139.93,
     "text": "Drop a PCAP in your browser and see what broke in plain words.\nPacketTriage checks 300+ network issues locally.",
     "date": "2026-12-31"
+  },
+  {
+    "full_name": "mino-minomushi/NatuPy",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "stars": 2226,
+    "language": "Python",
+    "license": "MIT",
+    "install": "pip install pytest",
+    "category": "Other",
+    "score": 673.14,
+    "text": "Natural breast motion for 3D avatars in pure Python.\nComputes 19 surface points in 1 ms per frame.",
+    "date": "2027-01-01"
+  },
+  {
+    "full_name": "anomalyco/bleed",
+    "url": "https://github.com/anomalyco/bleed",
+    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "stars": 1706,
+    "language": null,
+    "license": "MIT",
+    "install": null,
+    "category": "Design & media",
+    "score": 569.4,
+    "text": "Layout, photo editing, and code on one canvas.\nbleed lets you and your AI agent design together via MCP.\nby @anomalyco",
+    "date": "2027-01-01"
+  },
+  {
+    "full_name": "AffPapa/Kaban",
+    "url": "https://github.com/AffPapa/Kaban",
+    "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+    "stars": 1187,
+    "language": "Swift",
+    "license": "MIT",
+    "install": null,
+    "category": "Productivity",
+    "score": 545.48,
+    "text": "Every window gets its own cookies, proxy, and login.\nKaban isolates profiles side by side on Mac.",
+    "date": "2027-01-01"
+  },
+  {
+    "full_name": "farrashaykar/not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "stars": 1197,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": "npm install -g not-just-x",
+    "category": "AI",
+    "score": 277.44,
+    "text": "Strip the AI habits out of your text without losing facts.\nnot-just-x rewrites machine slop to read like a person.",
+    "date": "2027-01-01"
+  },
+  {
+    "full_name": "AgentlyLabs/OpenFactory",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "stars": 1580,
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 198.3,
+    "text": "Run Claude, Codex, Grok side‑by‑side from one terminal.  \nOpenFactory lets one AI build, another review, you stay in control.  \nby @agently_ai",
+    "date": "2027-01-01"
   }
 ]
