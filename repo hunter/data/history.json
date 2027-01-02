@@ -2473,5 +2473,70 @@
     "score": 198.3,
     "text": "Run Claude, Codex, Grok side‑by‑side from one terminal.  \nOpenFactory lets one AI build, another review, you stay in control.  \nby @agently_ai",
     "date": "2027-01-01"
+  },
+  {
+    "full_name": "chayanforyou/OpenScanner",
+    "url": "https://github.com/chayanforyou/OpenScanner",
+    "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "stars": 1260,
+    "language": "Kotlin",
+    "license": "GPL-3.0",
+    "install": null,
+    "category": "Productivity",
+    "score": 771.07,
+    "text": "A phone scanner with no ads, accounts, or subscriptions.\nOpenScanner edits, runs OCR, and merges PDFs offline.\nby @chayanforyou",
+    "date": "2027-01-02"
+  },
+  {
+    "full_name": "yasirnoori/unslop-dashboard",
+    "url": "https://github.com/yasirnoori/unslop-dashboard",
+    "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+    "stars": 1646,
+    "language": "CSS",
+    "license": "MIT",
+    "install": null,
+    "category": "AI",
+    "score": 728.47,
+    "text": "Turn messy vibecoded screens into clean UI.\nunslop-dashboard gives Claude strict design rules.",
+    "date": "2027-01-02"
+  },
+  {
+    "full_name": "Accio-org/SkyCUA",
+    "url": "https://github.com/Accio-org/SkyCUA",
+    "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+    "stars": 1471,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "install": null,
+    "category": "Other",
+    "score": 504.36,
+    "text": "A computer-use agent built for real-time actions.\nSkyCUA splits fast reflexes from slow planning.",
+    "date": "2027-01-02"
+  },
+  {
+    "full_name": "iagoesteevezz/toysRust",
+    "url": "https://github.com/iagoesteevezz/toysRust",
+    "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+    "stars": 1609,
+    "language": "Rust",
+    "license": "MIT",
+    "install": "winget install MartinStorsjo.LLVM-MinGW.UCRT",
+    "category": "Productivity",
+    "score": 348.09,
+    "text": "42 Windows utilities, under 4 MB of RAM.  \ntoysRust replaces PowerToys with a single tiny process.",
+    "date": "2027-01-02"
+  },
+  {
+    "full_name": "sunmodza/picgrep",
+    "url": "https://github.com/sunmodza/picgrep",
+    "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+    "stars": 463,
+    "language": "Rust",
+    "license": "MIT",
+    "install": "brew install sunmodza/picgrep/picgrep",
+    "category": "AI",
+    "score": 183.91,
+    "text": "picgrep lets you grep images by objects, text or CLIP – all offline.",
+    "date": "2027-01-02"
   }
 ]
